@@ -216,7 +216,15 @@ async function fetchText(url) {
 
 function extractTableCells(trHtml) {
   return [...trHtml.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)]
-    .map((m) => m[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
+    .map((m, index) => {
+      let content = m[1];
+      if (index === 0) {
+        const names = [...content.matchAll(/<span\b[^>]*class=["'][^"']*\bgold-table__name\b[^"']*["'][^>]*>([\s\S]*?)<\/span>/gi)];
+        if (names.length > 1) return '';
+        if (names.length === 1) content = names[0][1];
+      }
+      return content.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    });
 }
 
 function parseRowsFromHtml(html) {

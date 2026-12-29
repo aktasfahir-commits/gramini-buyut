@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-28T23:36:00.243Z",
+  "updatedAt": "2026-12-29T05:28:37.534Z",
   "source": "auto",
   "status": "ok",
   "sources": {
     "participation": {
       "label": "Katılım",
       "sourceName": "Dünya Katılım referans kuru",
-      "lastSuccessAt": "2026-12-28T23:36:00.243Z",
+      "lastSuccessAt": "2026-12-29T05:28:37.534Z",
       "dataStatus": "live",
       "gold": {
-        "buy": 5933.52,
-        "sell": 5967.9,
-        "changePercent": -0.06
+        "buy": 5941.76,
+        "sell": 5973.97,
+        "changePercent": 0.1
       },
       "silver": {
-        "buy": 69.57,
-        "sell": 70,
-        "changePercent": 0.44
+        "buy": 70.19,
+        "sell": 70.6,
+        "changePercent": 0.86
       }
     },
     "freeMarket": {
       "label": "Serbest Piyasa",
       "sourceName": "Serbest Piyasa referansı",
-      "lastSuccessAt": "2026-12-28T23:36:00.243Z",
+      "lastSuccessAt": "2026-12-29T05:28:37.534Z",
       "dataStatus": "live",
       "gold": {
-        "buy": 5983.23,
-        "sell": 5984.15,
-        "changePercent": 0.45
+        "buy": 5989.6,
+        "sell": 5990.55,
+        "changePercent": 0.11
       },
       "silver": {
-        "buy": 69.76,
-        "sell": 69.88,
-        "changePercent": 0.91
+        "buy": 70.37,
+        "sell": 70.47,
+        "changePercent": 0.84
       }
     }
   }
